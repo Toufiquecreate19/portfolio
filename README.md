@@ -15,9 +15,9 @@ Hi, I'm Mohammad Toufique. This is my first personal portfolio website. I made i
 - A dark/light mode button in the top corner
 
 ## Screenshots
-![Light mode](light.png)
-![Dark mode](dark.png)
-![Quiz score](quiz.png)
+![Light mode](light.png.png)
+![Dark mode](dark.png.png)
+![Quiz score](quiz.png.png)
 
 ## What I used
 - HTML, CSS and JavaScript
