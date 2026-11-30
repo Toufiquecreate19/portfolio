@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohammad Toufique – Personal Profile</title>
+<style>
+:root{
+  --bg:#f6f3ee;--surface:#ffffff;--text:#1d2b2a;--muted:#5b6b69;--accent:#0f766e;--accent2:#c2410c;--line:#d9d4ca;--accent-text:#ffffff;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1a19;--surface:#172423;--text:#e8f0ee;--muted:#9db2ae;--accent:#5eead4;--accent2:#fdba74;--line:#2b3f3c;--accent-text:#0f1a19}
+}
+:root[data-theme="dark"]{--bg:#0f1a19;--surface:#172423;--text:#e8f0ee;--muted:#9db2ae;--accent:#5eead4;--accent2:#fdba74;--line:#2b3f3c;--accent-text:#0f1a19}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Georgia,"Iowan Old Style",serif;transition:background .3s,color .3s}
+h1,h2,h3,nav,button,.tag{font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif}
+header.bar{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+nav a{color:var(--text);text-decoration:none;margin-right:16px;font-size:15px;padding:4px 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a:focus-visible{color:var(--accent);border-color:var(--accent)}
+button{font-size:15px;cursor:pointer}
+#themeBtn{background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:6px 14px;transition:transform .2s,border-color .2s}
+#themeBtn:hover{border-color:var(--accent);transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+.hero{padding:72px 0 48px}
+.hero h1{font-size:clamp(38px,8vw,64px);line-height:1.05;margin:0 0 14px;letter-spacing:-1px}
+.hero p{max-width:60ch;color:var(--muted);margin:0 0 24px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);padding:10px 20px;border-radius:6px;text-decoration:none;font-family:"Trebuchet MS",Arial,sans-serif;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 6px 0 var(--accent2)}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:18px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.skill{margin-bottom:14px}
+.skill span{display:flex;justify-content:space-between;font-family:"Trebuchet MS",Arial,sans-serif;font-size:15px}
+.meter{height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:4px}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:6px;transition:background .2s}
+.skill:hover .meter i{background:var(--accent2)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;transition:background .2s,color .2s}
+.tag:hover{background:var(--accent);color:var(--accent-text)}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:14px}
+.q p{margin:0 0 10px;font-weight:bold}
+.q label{display:block;padding:8px 10px;border-radius:6px;cursor:pointer;transition:background .15s}
+.q label:hover{background:var(--bg)}
+.q.right{border-color:#16a34a}.q.wrong{border-color:#dc2626}
+.fb{font-size:14px;margin-top:6px;color:var(--muted)}
+.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.actions button{border:none;border-radius:6px;padding:10px 20px;background:var(--accent);color:var(--accent-text)}
+.actions button.alt{background:var(--surface);color:var(--text);border:1px solid var(--line)}
+#score{font-family:"Trebuchet MS",Arial,sans-serif;font-size:20px;margin-top:14px;min-height:30px}
+footer{padding:30px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#quiz">Quiz</a><a href="#contact">Contact</a></nav>
+  <button id="themeBtn" aria-label="Toggle dark or light mode">Dark mode</button>
+</div></header>
+
+<main class="wrap">
+  <div class="hero" id="about">
+    <h1>Hi, I’m Mohammad Toufique.</h1>
+    <p>I’m a student learning web development. I build small, clear web pages and I’m using AI tools like Cursor and Bolt.new to learn faster.</p>
+    <a class="btn" href="#quiz">Take the quiz</a>
+  </div>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill"><span>HTML <b>85%</b></span><div class="meter"><i style="width:85%"></i></div></div>
+    <div class="skill"><span>CSS <b>75%</b></span><div class="meter"><i style="width:75%"></i></div></div>
+    <div class="skill"><span>JavaScript <b>60%</b></span><div class="meter"><i style="width:60%"></i></div></div>
+    <div class="skill"><span>Git and GitHub <b>55%</b></span><div class="meter"><i style="width:55%"></i></div></div>
+    <div class="tags"><span class="tag">Cursor</span><span class="tag">Bolt.new</span><span class="tag">Vercel</span><span class="tag">Responsive design</span></div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card"><h3>Profile page</h3><p>This page, built with HTML, CSS and JavaScript.</p></div>
+      <div class="card"><h3>Bolt.new app</h3><p>A web app made from a plain English prompt.</p></div>
+      <div class="card"><h3>Portfolio</h3><p>Final project deployed on Vercel.</p></div>
+    </div>
+  </section>
+
+  <section id="quiz">
+    <h2>Web basics quiz</h2>
+    <div id="quizBox"></div>
+    <div class="actions"><button id="submitBtn">Check answers</button><button id="resetBtn" class="alt">Try again</button></div>
+    <div id="score" role="status"></div>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Want to work together or just say hi? Send me an email.</p>
+    <a class="btn" href="mailto:mohmmadtoufique056@gmail.com">Email me</a>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Mohammad Toufique</div></footer>
+
+<script>
+// Theme toggle
+(function(){
+  var root=document.documentElement,btn=document.getElementById('themeBtn');
+  function isDark(){return root.dataset.theme?root.dataset.theme==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches}
+  function label(){btn.textContent=isDark()?'Light mode':'Dark mode'}
+  try{var s=localStorage.getItem('theme');if(s)root.dataset.theme=s}catch(e){}
+  label();
+  btn.addEventListener('click',function(){
+    var next=isDark()?'light':'dark';root.dataset.theme=next;
+    try{localStorage.setItem('theme',next)}catch(e){}
+    label();
+  });
+})();
+
+// Quiz
+var questions=[
+  {q:'What does HTML stand for?',o:['HyperText Markup Language','High Text Machine Language','Hyperlinks and Text Markup Logic','Home Tool Markup Language'],a:0},
+  {q:'Which CSS property changes the text colour?',o:['font-style','color','text-decoration','background'],a:1},
+  {q:'Which symbol starts a CSS class selector?',o:['#','*','.','@'],a:2},
+  {q:'Which method finds an element by its id in JavaScript?',o:['getElementById()','queryClass()','findId()','selectTag()'],a:0},
+  {q:'Which pseudo-class styles an element when the mouse is over it?',o:[':active',':focus',':visited',':hover'],a:3}
+];
+var box=document.getElementById('quizBox'),scoreEl=document.getElementById('score');
+function build(){
+  box.innerHTML='';scoreEl.textContent='';
+  questions.forEach(function(item,i){
+    var d=document.createElement('div');d.className='q';d.id='q'+i;
+    var p=document.createElement('p');p.textContent=(i+1)+'. '+item.q;d.appendChild(p);
+    item.o.forEach(function(opt,j){
+      var l=document.createElement('label');
+      var r=document.createElement('input');r.type='radio';r.name='q'+i;r.value=j;
+      l.appendChild(r);l.appendChild(document.createTextNode(' '+opt));d.appendChild(l);
+    });
+    var f=document.createElement('div');f.className='fb';d.appendChild(f);
+    box.appendChild(d);
+  });
+}
+document.getElementById('submitBtn').addEventListener('click',function(){
+  var score=0,unanswered=0;
+  questions.forEach(function(item,i){
+    var d=document.getElementById('q'+i),c=d.querySelector('input:checked'),f=d.querySelector('.fb');
+    d.classList.remove('right','wrong');
+    if(!c){unanswered++;f.textContent='Pick an answer.';return}
+    if(+c.value===item.a){score++;d.classList.add('right');f.textContent='Correct.'}
+    else{d.classList.add('wrong');f.textContent='Not quite. Correct answer: '+item.o[item.a]}
+  });
+  if(unanswered){scoreEl.textContent='Answer all 5 questions first ('+unanswered+' left).';return}
+  var msg=score===5?'Perfect score!':score>=3?'Good work.':'Keep practising.';
+  scoreEl.textContent='Your score: '+score+' / 5. '+msg;
+});
+document.getElementById('resetBtn').addEventListener('click',build);
+build();
+</script>
+</body>
+</html>
