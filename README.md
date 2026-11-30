@@ -3,7 +3,7 @@
 Hi, I'm Mohammad Toufique. This is my first personal portfolio website. I made it while learning web development, using HTML, CSS and JavaScript, and I used AI tools to help me along the way.
 
 ## Links
-- **Live website:** PASTE-YOUR-VERCEL-LINK-HERE
+- **Live website:** https://mohammad-toufique.vercel.app/#quiz
 - **GitHub:** https://github.com/Toufiquecreate19/portfolio
 
 ## What's on the website
@@ -15,9 +15,9 @@ Hi, I'm Mohammad Toufique. This is my first personal portfolio website. I made i
 - A dark/light mode button in the top corner
 
 ## Screenshots
-![Light mode](screenshots/light.png)
-![Dark mode](screenshots/dark.png)
-![Quiz score](screenshots/quiz.png)
+![Light mode](light.png)
+![Dark mode](dark.png)
+![Quiz score](quiz.png)
 
 ## What I used
 - HTML, CSS and JavaScript
@@ -32,7 +32,7 @@ Hi, I'm Mohammad Toufique. This is my first personal portfolio website. I made i
 - How to upload a project to GitHub and publish it with Vercel
 
 ## Feedback and improvement
-- **Feedback I got:** WRITE WHAT YOUR TEACHER OR CLASSMATES SAID
+- **Feedback still yet to come
 - **Improvement I made:** I added a Contact section with an email button and a Contact link in the menu.
 
 ## Contact
